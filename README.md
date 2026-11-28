@@ -15,4 +15,4 @@ streamlit run app.py
 
 ## Live app
 
-(link coming after deployment)
+(https://ufo-sightings-dashboard.streamlit.app/)
